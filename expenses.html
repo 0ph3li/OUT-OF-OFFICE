@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  OUT OF OFFICE — expenses · your bag
+  v4 "2004, today"
+
+  the bag, filed as an expense report. finance approves everything.
+
+  head ............. the giant total (it counts), the claim summary
+  the sheet ........ expenses_fw26.xls: a real little spreadsheet:
+                     click a cell, the formula bar shows it; qty
+                     with + / −, remove a line, =SUM() at the bottom;
+                     "unclaimed" pieces to add from the collection
+  the receipt ...... the itemised receipt prints as you scroll
+  submit ........... how you collect it (at your 1:1 fitting, at your
+                     desk, at 17:59); submit → the approval chain:
+                     you → your manager → finance → HR → APPROVED.
+                     no card: you pay at the showroom
+  sign off ......... expensed. no regrets.
+
+  concept, design & code by ghostly.grl ♥
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>expenses — your bag · OUT OF OFFICE</title>
+<meta name="description" content="your out of office bag, filed as an expense report: the pieces, the receipt, and an approval chain that always says yes. collect it at your 1:1 fitting on the 47th floor.">
+<meta name="theme-color" content="#f4f1ec">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..900;1,300..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/expenses.css">
+</head>
+<body class="pv">
+
+  <!-- ═══════════ TOP ═══════════ -->
+  <header class="top">
+    <p class="top-l">expenses · fall / winter 26</p>
+    <a href="index.html" class="top-logo" aria-label="out of office, home">OUT OF OFFICE</a>
+    <p class="top-r"><b class="bag-n">0</b> items · <span class="js-top-tot">€0</span></p>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ 01 · THE HEAD (the total) ═══════════ -->
+    <section class="xh" aria-label="your expenses">
+      <div class="xh-l">
+        <p class="xh-k">expense report · your bag · <span class="js-xh-st">draft</span></p>
+        <h1 class="xh-h"><span class="xh-cur">€</span><span class="js-big">0</span></h1>
+        <p class="xh-s">your bag, filed as an expense report. <em>finance approves everything. it's a business expense.</em></p>
+      </div>
+      <aside class="sum" aria-label="claim summary">
+        <p class="sum-h"><i class="logo-ooo"><i></i><i></i><i></i></i> claim summary <small class="js-claim-no">no. 0047</small></p>
+        <dl>
+          <div><dt>claimant</dt><dd>you · employee 0047</dd></div>
+          <div><dt>items</dt><dd><b class="bag-n">0</b></dd></div>
+          <div><dt>subtotal</dt><dd class="js-sub">€0</dd></div>
+          <div><dt>tax</dt><dd>€0 <em>(business expense)</em></dd></div>
+          <div><dt>policy limit</dt><dd>unlimited</dd></div>
+          <div><dt>status</dt><dd><b class="sum-st js-sum-st">draft</b></dd></div>
+        </dl>
+        <a href="#sheet" class="gpill gpill--ink mgn sum-go" data-cursor="open">open the report</a>
+      </aside>
+    </section>
+
+    <!-- ═══════════ 02 · THE SHEET ═══════════ -->
+    <section class="sh" id="sheet" aria-label="the expense sheet">
+      <div class="xl">
+        <div class="det-bar"><span class="det-path">expenses_<b>fw26</b>.xls · sheet 1 of 1</span><span class="det-dots"><i></i><i></i><i></i></span></div>
+        <div class="xl-fx"><span class="xl-ref js-ref">A1</span><i>fx</i><span class="xl-f js-fx">expense report · out of office · fw26</span></div>
+        <div class="xl-wrap" data-lenis-prevent>
+          <table class="xl-t" aria-label="expenses">
+            <thead><tr><th class="xl-n"></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead>
+            <tbody class="js-rows"></tbody>
+          </table>
+        </div>
+        <div class="xl-tabs"><span class="on">expenses</span><span>receipts</span><span>do not open</span></div>
+      </div>
+
+      <div class="un">
+        <p class="un-k">unclaimed · still in your inbox</p>
+        <div class="un-row js-un"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 03 · THE RECEIPT ═══════════ -->
+    <section class="rc" aria-label="the receipt">
+      <div class="rc-l">
+        <h2 class="rc-h">the <em>receipt.</em></h2>
+        <p class="rc-s">keep it for finance. or don't, they never ask.</p>
+        <figure class="rc-pic"><div class="slot" data-img="EXPENSES/receipt.jpg" data-note="portrait, 2000s: a girl leaving a boutique with shopping bags, sunglasses, pinstripe, a receipt between her teeth, flash"></div></figure>
+      </div>
+      <div class="rc-r">
+        <div class="slot-print" aria-hidden="true"></div>
+        <div class="paper js-paper">
+          <p class="pp-logo"><span class="logo-ooo"><i></i><i></i><i></i></span>OUT OF OFFICE</p>
+          <p class="pp-ad">47th floor, porta nuova<br>milano · open 10:00–17:59</p>
+          <p class="pp-ln">- - - - - - - - - - - - - - - - - - - -</p>
+          <p class="pp-meta"><span class="js-rc-date">—</span><span class="js-rc-no">#0047</span></p>
+          <p class="pp-ln">- - - - - - - - - - - - - - - - - - - -</p>
+          <ul class="pp-list js-rc-list"></ul>
+          <p class="pp-ln">- - - - - - - - - - - - - - - - - - - -</p>
+          <p class="pp-tot"><span>total</span><b class="js-rc-tot">€0</b></p>
+          <p class="pp-sm"><span>tax</span><span>€0.00 (it's for work)</span></p>
+          <p class="pp-sm"><span>paid</span><span>at the fitting</span></p>
+          <p class="pp-ln">- - - - - - - - - - - - - - - - - - - -</p>
+          <p class="pp-bye">thank you for leaving early ♡</p>
+          <p class="pp-bc"></p>
+          <p class="pp-ft">no refunds after 17:59</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 04 · SUBMIT FOR APPROVAL ═══════════ -->
+    <section class="ap" aria-label="submit for approval">
+      <div class="ap-l">
+        <p class="ap-k">step 2 of 2 · submit for approval</p>
+        <h2 class="ap-h">submit <em>for approval.</em></h2>
+        <p class="ap-s">no card, no checkout. you pay when you collect it, on the 47th floor. finance just has to say yes. they will.</p>
+      </div>
+
+      <form class="af js-af" novalidate>
+        <div class="det-bar"><span class="det-path">approval request · <b class="js-af-no">no. 0047</b></span><span class="det-dots"><i></i><i></i><i></i></span></div>
+        <div class="af-in">
+          <label class="af-row"><span>name</span><input class="js-af-name" autocomplete="name" placeholder="your name" maxlength="40"></label>
+          <label class="af-row"><span>email</span><input class="js-af-mail" type="email" autocomplete="email" placeholder="you@anywhere" maxlength="60"></label>
+          <div class="af-row af-row--top"><span>collect</span>
+            <div class="pk">
+              <label><input type="radio" name="pick" value="fitting" checked><i><b>at my 1:1 fitting</b><small class="js-pk-fit">no fitting booked yet · book one</small></i></label>
+              <label><input type="radio" name="pick" value="desk"><i><b>at my desk</b><small>by internal mail, discreetly</small></i></label>
+              <label><input type="radio" name="pick" value="lift"><i><b>at the lift, 17:59</b><small>someone in sunglasses will hand it over</small></i></label>
+            </div>
+          </div>
+          <p class="af-f"><span><b class="bag-n">0</b> items · <b class="js-af-tot">€0</b></span><button type="submit" class="gpill gpill--ink mgn" data-cursor="submit">submit for approval</button></p>
+        </div>
+
+        <div class="ch" aria-live="polite">
+          <ol class="ch-list">
+            <li><i></i><b>you</b><span>submitted</span></li>
+            <li><i></i><b>your manager</b><span>approved without opening it</span></li>
+            <li><i></i><b>finance</b><span>approved. “it's for work.”</span></li>
+            <li><i></i><b>HR</b><span>approved. asked where the skirt is from.</span></li>
+          </ol>
+          <div class="ch-ok">
+            <p class="ch-stamp" aria-hidden="true">approved</p>
+            <p class="ch-k">order <b class="js-ord">OOO-0047</b></p>
+            <p class="ch-h">expensed. <em>no regrets.</em></p>
+            <p class="ch-s js-ch-s">we'll have it ready.</p>
+            <p class="ch-btns"><a href="meeting.html" class="gpill gpill--ink js-ch-fit" data-cursor="book it">book your fitting</a><button type="button" class="gpill js-ch-new" data-cursor="new report">start a new report</button></p>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- ═══════════ 05 · SIGN OFF ═══════════ -->
+    <section class="sign" aria-label="sign off">
+      <p class="sign-q">every outfit is a <em>business expense</em> if you wear it to the office.</p>
+      <div class="sign-row">
+        <p class="sign-l">kind regards,<br><em>ghostly.grl ♥</em><br><small>sent from my pink razr</small></p>
+        <div class="sign-pills">
+          <a href="inbox.html" class="gpill gpill--ink mgn" data-cursor="open">back to the inbox · 8 messages</a>
+          <a href="index.html" class="gpill mgn" data-cursor="home">home</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="ft">
+    <figure class="ft-a"><div class="slot" data-img="HOME/legs.jpg" data-note="pinstripe suit, black tights, white glove, newspaper, leather bag"></div></figure>
+    <div class="ft-mid">
+      <p class="ft-claim">dressed for the meeting.<br><em>gone before it ends.</em></p>
+      <div class="ft-cols">
+        <p><b>showroom</b>47th floor, porta nuova<br>milano · by appointment</p>
+        <p><b>office hours</b>mon–fri, 10:00–17:59<br>never on fridays after lunch</p>
+        <p><b>pages</b><a href="inbox.html">collection</a><a href="memo.html">the column</a><a href="meeting.html">1:1 fitting</a><a href="hr.html">HR</a><a href="expenses.html">bag</a></p>
+      </div>
+      <p class="ft-big">OUT OF OFFICE</p>
+      <div class="ft-bot"><span>© 2026 out of office · all rights reserved, none respected</span><span class="ft-sign">ghostly.grl <i>♥</i></span><span>a concept, not a real label</span></div>
+    </div>
+    <figure class="ft-b"><div class="slot" data-img="HOME/cabinet.jpg" data-note="two girls on a filing cabinet, white studio, phone cord, pinstripe"></div></figure>
+  </footer>
+
+  <!-- ═══════════ TASKBAR (from v1) ═══════════ -->
+  <nav class="bar" aria-label="main">
+    <div class="bar-l">
+      <a href="inbox.html" class="task" data-cursor="open"><i class="t-ico t-folder"></i><span>collection</span></a>
+      <a href="memo.html" class="task" data-cursor="open"><i class="t-ico t-doc"></i><span>the column</span></a>
+    </div>
+    <button class="orb" aria-label="start" aria-expanded="false" data-cursor="start"><span class="logo-ooo"><i></i><i></i><i></i></span></button>
+    <div class="bar-r">
+      <a href="meeting.html" class="task" data-cursor="open"><i class="t-ico t-cal"></i><span>fitting</span></a>
+      <a href="hr.html" class="task" data-cursor="open"><i class="t-ico t-hr"></i><span>HR</span></a>
+      <a href="expenses.html" class="task task--bag" data-cursor="your bag"><span>bag</span><b class="bag-n">0</b></a>
+      <p class="tray"><button class="snd js-play" aria-label="music" data-cursor="music"><i class="spk"></i><i class="eq"><b></b><b></b><b></b><b></b></i></button><i class="tray-dot"></i><span class="tray-s">in a meeting</span><time class="tray-t">--:--</time></p>
+    </div>
+  </nav>
+  <div class="start" aria-hidden="true">
+    <div class="start-user"><span class="logo-ooo"><i></i><i></i><i></i></span><p>you<small>employee 0047</small></p></div>
+    <ul class="start-list">
+      <li><a href="index.html"><i>00</i>home</a></li>
+      <li><a href="inbox.html"><i>01</i>collection<small>8 new messages</small></a></li>
+      <li><a href="memo.html"><i>02</i>the column<small>the journal</small></a></li>
+      <li><a href="meeting.html"><i>03</i>1:1 fitting<small>book the showroom</small></a></li>
+      <li><a href="hr.html"><i>04</i>HR<small>about us</small></a></li>
+      <li><a href="expenses.html"><i>05</i>bag<small>your expenses</small></a></li>
+    </ul>
+    <div class="start-foot"><span>out of office · fw26</span><button class="js-off">⏻ clock out</button></div>
+  </div>
+  <div class="off" aria-hidden="true"><p>it's now safe to turn off your computer.</p><small>(click to clock back in)</small></div>
+
+  <!-- cursor: the old arrow + a tooltip -->
+  <div class="cur" aria-hidden="true"><svg class="cur-a" viewBox="0 0 24 34"><path d="M2 2 L2 27 L8.5 21 L13 31.5 L17.5 29.5 L13 19.5 L21.5 19.5 Z"/></svg><span class="cur-t"></span></div>
+  <div class="toast" role="status"><b class="toast-k">HR</b><span class="toast-t"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/expenses.js"></script>
+</body>
+</html>
+<!--
+                 /\_/\
+                ( o.o )      OUT OF OFFICE · office siren womenswear
+           .---( > ^ < )--.  47th floor, porta nuova, milano
+           |  .--------.  |  dressed for the meeting.
+           |  |  OOO   |  |  gone before it ends.
+           |  |  ____  |  |
+           |  '--------'  |  the cat sleeps on the warm monitor.
+           '---.______.---'  HR has been informed.
+              __|____|__
+
+        _                  _    _                         _
+  __ _ | |__    ___   ___ | |_ | | _   _      __ _  _ __ | |
+ / _` || '_ \  / _ \ / __|| __|| || | | |    / _` || '__|| |
+| (_| || | | || (_) |\__ \| |_ | || |_| | _ | (_| || |   | |
+ \__, ||_| |_| \___/ |___/ \__||_| \__, |(_) \__, ||_|   |_|
+ |___/                             |___/     |___/    ♥
+
+   concept, design & code · sent from the 47th floor
+-->

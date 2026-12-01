@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  OUT OF OFFICE — office siren womenswear · showroom, 47th floor, milano
+  home · v4 "2004, today"
+
+  dressed for the meeting. gone before it ends.
+  a clean, modern fashion site with huge photos. the 2004 is in the
+  clothes, the photos and the voice, plus a few y2k pieces taken
+  from her refs: the glossy taskbar with a real clock (from v1),
+  glowing spaced titles, glass pills, chat bubbles, a cut-out girl
+  stepping between sections, a dark widget dashboard, the vista
+  campaign, the distressed OFFICE SIREN poster.
+
+  screens follow the refs:
+  hero ............. PINSUNGMI (spaced glowing title over a photo, glass pills, chat bubbles)
+  the column ....... prova 2 (carrie voice) + the cut-out girl (cozy collage)
+  collection ....... COZY shop (mono title, filter bar, cards with black add-to-bag)
+  campaign ......... "say hello to ipod" vista desktop
+  dashboard ........ "don't be a groupie" dark widgets
+  after hours ...... OFFICE SIREN CRT poster + prompt-bar newsletter
+  footer ........... pinstripe legs + filing cabinet
+  taskbar .......... from v1: orb, start menu, real clock, in a meeting / out of office
+
+  concept, design & code by ghostly.grl ♥
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OUT OF OFFICE — office siren womenswear</title>
+<meta name="description" content="out of office is an office siren womenswear label from milano. pinstripe, sheer shirts, slingbacks, thin metal glasses. dressed for the meeting, gone before it ends.">
+<meta name="theme-color" content="#f4f1ec">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..900;1,300..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home is-loading">
+
+  <!-- ═══════════ LOADER · the name glows in, letter by letter ═══════════ -->
+  <div class="ld" aria-hidden="true">
+    <p class="ld-t"><span>O</span><span>U</span><span>T</span><i></i><span>O</span><span>F</span><i></i><span>O</span><span>F</span><span>F</span><span>I</span><span>C</span><span>E</span></p>
+    <div class="ld-line"><i></i></div>
+    <p class="ld-s">clocking in<b>…</b></p>
+    <div class="ld-enter">
+      <button class="gpill gpill--ink js-enter" data-sound="1" data-cursor="♫ toxic">enter with sound <i>♫</i></button>
+      <button class="gpill js-enter" data-sound="0" data-cursor="shh">enter in silence</button>
+    </div>
+  </div>
+
+  <!-- ═══════════ TOP (just the name) ═══════════ -->
+  <header class="top">
+    <p class="top-l">issue 47 · fall / winter 26</p>
+    <a href="index.html" class="top-logo" aria-label="out of office, home">OUT OF OFFICE</a>
+    <p class="top-r">milano · 47th floor</p>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ 01 · HERO (pinsungmi) ═══════════ -->
+    <section class="hero" aria-label="out of office">
+      <div class="hero-pic"><div class="slot" data-img="HOME/hero.jpg" data-note="full-bleed, 2004 paparazzi energy: a girl in a pencil skirt + sheer shirt leaving an office at night, flash, pink razr in hand"></div></div>
+      <h1 class="glow" aria-label="out of office"><span>O</span><span>U</span><span>T</span> <span>O</span><span>F</span> <span>O</span><span>F</span><span>F</span><span>I</span><span>C</span><span>E</span></h1>
+      <p class="hero-sub">dressed for the meeting. <em>gone before it ends.</em></p>
+      <div class="hero-pills">
+        <a href="inbox.html" class="gpill mgn" data-cursor="clock in">shop the collection</a>
+        <a href="meeting.html" class="gpill mgn" data-cursor="book it">book a 1:1 fitting</a>
+      </div>
+      <p class="bubble bubble--a js-chat" data-msgs="i'm currently out of office *°•. ✨|reply-all? never ♡|is it 5:59 yet?|cc: everyone. i'm leaving."><span class="bt">i'm currently out of office *°•. ✨</span></p>
+      <p class="bubble bubble--b js-chat" data-msgs="the 9am got moved. again.|HR wants a word about your skirt|you up? the meeting is at 9|accounts asked about the blouse"><span class="bt">the 9am got moved. again.</span><i class="heart">♥</i></p>
+      <div class="hero-foot"><span>memo 01 · the overtime collection</span><button class="np js-play" data-cursor="play / pause"><i class="eq"><b></b><b></b><b></b><b></b></i><span class="np-t">music for leaving at 5:59</span></button><span class="hero-scroll">scroll <i></i></span></div>
+    </section>
+
+    <!-- now playing ticker (msn "what i'm listening to") -->
+    <div class="tick" aria-label="now playing"><div class="tick-track"></div></div>
+
+    <!-- ═══════════ 02 · THE COLUMN (prova 2) + the cut-out girl ═══════════ -->
+    <section class="col" aria-label="the column">
+      <div class="col-t">
+        <p class="col-k">the column · no. 47</p>
+        <p class="col-q">I couldn't help but wonder: <span>when did the office</span> become the runway?</p>
+        <p class="col-p">somewhere between the 9am and the 5:59, a pencil skirt stopped being a uniform and started being a statement. <b>out of office</b> makes the clothes for that moment: pinstripe, sheer shirts, slingback kitten heels, thin metal glasses. dress code optional. leaving early, mandatory.</p>
+        <a href="memo.html" class="col-more gpill gpill--ink mgn" data-cursor="read">read the column</a>
+      </div>
+      <figure class="col-pic"><div class="slot" data-img="HOME/column.jpg" data-note="tall portrait: woman at a desk, blazer + cigarette pants, a newspaper, a cosmopolitan, early-2000s editorial"></div></figure>
+      <figure class="girl" aria-hidden="true">
+        <div class="slot slot--cut" data-img="HOME/girl.png" data-note="cut out, full body: sheer black shirt, grey pinstripe mini, kitten heels, long dark hair"></div>
+        <p class="bubble bubble--girl">reply-all? never <span>♡</span></p>
+      </figure>
+    </section>
+
+    <!-- ═══════════ 03 · COLLECTION (cozy shop) ═══════════ -->
+    <section class="coll" id="collection" aria-label="the collection">
+      <div class="coll-head">
+        <div class="filters" aria-hidden="true"><span class="f-on">filters (8)</span><span>colour ▾</span><span>size ▾</span><span>sort by ▾</span></div>
+        <h2 class="coll-h">COLLECTION</h2>
+        <div class="coll-feat">
+          <div>
+            <p class="cf-n">the long meeting</p>
+            <p class="cf-p">€160,00</p>
+            <p class="cf-k">description •</p>
+            <p class="cf-d">long pencil skirt in grey chalk-stripe wool, high waist, belt loops, a slit at the back for the walk out. lined, made in small runs in milano. the 9am runs long, and so does the skirt.</p>
+            <p class="cf-k">colour</p>
+            <p class="sw"><i style="--c:#d9d5cf"></i><i style="--c:#7d7b78"></i><i style="--c:#2a2a2c"></i><i style="--c:#e7a6c3"></i></p>
+            <div class="cf-row"><span class="qty"><button aria-label="less">−</button><b>1</b><button aria-label="more">+</button></span><button class="cart js-claim" data-slug="the-long-meeting" data-cursor="add it">add to bag</button></div>
+          </div>
+          <figure class="cf-pic"><div class="slot" data-img="HOME/runway.jpg" data-note="runway shot, sheer black + pink lace, full body"></div><p class="bubble bubble--cf">runs to the ankle <span>♡</span></p></figure>
+        </div>
+      </div>
+      <ul class="nums"><li><b>01</b>limited pieces, no restocks</li><li><b>02</b>made in small runs, milano</li><li><b>03</b>shipping across europe</li></ul>
+      <ul class="grid" id="grid"></ul>
+      <a href="inbox.html" class="coll-all gpill gpill--ink mgn" data-cursor="all 8">view the whole collection</a>
+    </section>
+
+    <!-- ═══════════ 04 · CAMPAIGN (say hello to ipod) ═══════════ -->
+    <section class="camp" aria-label="the campaign">
+      <i class="rip rip-a" aria-hidden="true"></i><i class="rip rip-b" aria-hidden="true"></i><div class="floor" aria-hidden="true"></div>
+      <figure class="glass g1" data-d="1"><div class="ph"><div class="slot" data-img="HOME/camp-01.jpg" data-note="the same girl, a grid of poses, white"></div></div><div class="foot"><i></i><i></i></div></figure>
+      <figure class="glass g2" data-d="1.6"><div class="ph"><div class="slot" data-img="HOME/camp-02.jpg" data-note="close portrait, white flowers"></div></div><div class="foot"><i></i><i></i></div></figure>
+      <figure class="glass g3" data-d=".7"><div class="ph"><div class="slot" data-img="HOME/camp-03.jpg" data-note="the old ad: pin. stripe. leave."></div></div></figure>
+      <figure class="glass g4" data-d="1.3"><div class="ph"><div class="slot" data-img="HOME/camp-04.jpg" data-note="crouching in white, mules"></div></div></figure>
+      <figure class="camp-girl" data-d=".4"><div class="slot slot--cut" data-img="HOME/camp-girl.png" data-note="cut out: sitting on a clear chair, silver mini dress, long black hair"></div></figure>
+      <div class="camp-say"><h2>Say hello to overtime.</h2><p><span>8 pieces in your inbox. no meeting required.</span></p></div>
+      <p class="camp-rmb">Pin. Stripe. Leave.<small>the fall / winter 26 campaign</small></p>
+    </section>
+
+    <!-- ═══════════ 05 · DASHBOARD (don't be a groupie) ═══════════ -->
+    <section class="dash" aria-label="your day" data-dark>
+      <div class="d-top">
+        <p class="d-ask">do you want to hear<br>about the next drop?</p>
+        <nav class="d-tabs" aria-label="dashboard"><button class="on">today</button><button>meetings</button><button>email</button><button>leave</button></nav>
+        <p class="d-ask d-ask--r">tap to see a little preview</p>
+      </div>
+      <div class="d-grid">
+        <div class="w w-intro">
+          <p class="w-title">Don't Be An Intern</p>
+          <p>the overtime collection is about love, the distance between your desk and the exit, and the need to be understood in a 9am. it's a sincere request to stay, to keep trying, and to leave at 5:59 anyway.</p>
+          <p>in short, it's what you wear when you've already decided.</p>
+        </div>
+        <figure class="w w-ph w-eye"><div class="slot" data-img="HOME/dash-eye.jpg" data-note="extreme close-up of an eye, lashes, warm"></div></figure>
+        <figure class="w w-ph w-phone"><div class="slot" data-img="HOME/dash-phone.jpg" data-note="an old office phone / payphone keypad, chrome"></div></figure>
+        <figure class="w w-ph w-big"><div class="slot" data-img="HOME/dash-big.jpg" data-note="2004 blonde close-up, flash, smiling, hair in her face"></div></figure>
+        <div class="w w-red" aria-hidden="true"></div>
+        <nav class="w w-rail" aria-label="shortcuts">
+          <a href="index.html" data-cursor="home"><i class="ic ic-home"></i></a>
+          <a href="inbox.html" data-cursor="collection"><i class="ic ic-grid"></i></a>
+          <a href="memo.html" data-cursor="the column"><i class="ic ic-doc"></i></a>
+          <a href="meeting.html" data-cursor="1:1 fitting"><i class="ic ic-cal"></i></a>
+          <a href="hr.html" data-cursor="HR"><i class="ic ic-bars"></i></a>
+          <button class="js-off" data-cursor="clock out"><i class="ic ic-power"></i></button>
+        </nav>
+        <div class="w w-prof">
+          <div class="slot w-prof-bg" data-img="HOME/dash-boots.jpg" data-note="black leather boots, on a car seat"></div>
+          <div class="w-prof-in">
+            <div class="avatar"><div class="slot" data-img="HOME/dash-avatar.jpg" data-note="tiny face"></div></div>
+            <p class="w-name">employee 0047<small>@outofoffice</small></p>
+            <dl class="stats"><div><dt>47</dt><dd>meetings skipped</dd></div><div><dt>1.8K</dt><dd>reply-alls ignored</dd></div><div><dt>0</dt><dd>regrets</dd></div></dl>
+            <p class="w-btns"><a href="hr.html">profile</a><a href="meeting.html">message</a></p>
+          </div>
+        </div>
+        <div class="w w-round">
+          <p class="w-h">ROUND AND<br>ROUND</p>
+          <p class="w-small">round and round, we'll leave at 5:59. the meeting goes around, the email comes around. why, why, why.</p>
+        </div>
+        <figure class="w w-ph w-face"><div class="slot" data-img="HOME/dash-face.jpg" data-note="soft close-up, cheek, warm light"></div></figure>
+        <div class="w w-how">
+          <p class="w-title w-title--sm">How To Leave At 5:59</p>
+          <span class="badge">1st<small>memo</small></span>
+          <p class="w-small">by employee 0047. live in milano, go to meetings, nod, never reply-all. take the stairs. wear the kitten heels that cover your whole excuse.</p>
+        </div>
+        <div class="w w-notif">
+          <p class="w-h">NOTIFICATIONS</p>
+          <p class="seen"><span class="on">seen</span><span>all</span></p>
+          <ul class="notif" id="notif"></ul>
+        </div>
+        <figure class="w w-ph w-post">
+          <p class="post-h"><i></i>@outofoffice <span>follow</span></p>
+          <div class="slot" data-img="HOME/dash-post.jpg" data-note="low-rise trousers, waist, 2004"></div>
+          <p class="post-f">♥ 47k · 💬 5,909 · ↗ 26k</p>
+        </figure>
+        <div class="w w-rings">
+          <p class="w-h">The first 24 hours</p>
+          <p class="w-small">of the drop, sold out:</p>
+          <div class="rings">
+            <div class="ring" style="--p:.24;--c:#c9a24a"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><circle class="r-on" cx="20" cy="20" r="16"/></svg><b data-to="24">0%</b></div>
+            <div class="ring" style="--p:.70;--c:#e7a6c3"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><circle class="r-on" cx="20" cy="20" r="16"/></svg><b data-to="70">0%</b></div>
+            <div class="ring" style="--p:.12;--c:#8cc4d6"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><circle class="r-on" cx="20" cy="20" r="16"/></svg><b data-to="12">0%</b></div>
+          </div>
+          <p class="w-small w-leg">· skirts · shirts · heels</p>
+        </div>
+        <div class="w w-player">
+          <div class="pl-top"><div class="pl-cover"><img src="img/covers/toxic.jpg" alt=""></div><p class="pl-t"><span class="pl-name">Toxic</span><small class="pl-by">Britney Spears · 2004</small></p><i class="eq eq--pl"><b></b><b></b><b></b><b></b><b></b></i></div>
+          <div class="pl-bar" data-cursor="seek"><i class="pl-fill"></i></div>
+          <p class="pl-time"><span class="pl-cur">0:00</span><span class="pl-dur">0:30</span></p>
+          <p class="pl-ctrl"><button class="pl-shuf" aria-label="shuffle" data-cursor="shuffle">⤮</button><button class="pl-prev" aria-label="previous" data-cursor="previous">⏮</button><button class="pl-play js-play" aria-label="play" data-cursor="play">▶</button><button class="pl-next" aria-label="next" data-cursor="next">⏭</button><button class="pl-rep" aria-label="repeat" data-cursor="repeat">⟳</button></p>
+          <ol class="pl-list" data-lenis-prevent></ol>
+        </div>
+        <div class="w w-search"><i class="ic ic-avatar"></i><p>employee 0047 on the moodboard</p><i class="ic ic-cam"></i></div>
+        <div class="w w-presave">
+          <p class="w-h">TAP FOR THE NEXT DROP!</p>
+          <p class="w-small">memo 02 will be out very soon, don't miss it.</p>
+          <p class="w-btns"><a href="#after">notify me</a><a href="memo.html">the column</a></p>
+        </div>
+        <div class="w w-brands">
+          <a href="meeting.html"><i>OOO</i>the 47th floor, milano</a>
+          <a href="meeting.html"><i>1:1</i>private fittings</a>
+          <a href="hr.html"><i>HR</i>human resources</a>
+        </div>
+      </div>
+      <p class="d-nav"><a href="#collection" class="dpill">back</a><a href="#after" class="dpill">next</a></p>
+    </section>
+
+    <!-- ═══════════ 06 · AFTER HOURS (office siren CRT poster) ═══════════ -->
+    <section class="after" id="after" aria-label="get the memo">
+      <figure class="after-pic">
+        <div class="slot" data-img="HOME/desk.jpg" data-note="beige CRT, files in a wire tray, black glasses, red lipstick, red nails (portrait)"></div>
+        <h2 class="worn"><span>OUT OF</span><span>OFFICE</span></h2>
+      </figure>
+      <div class="after-r">
+        <p class="col-k">after hours</p>
+        <p class="after-h">the memo, <em>in your inbox</em>, once per drop.</p>
+        <p class="after-p">no reply-all. no calendar invites. just the next collection, before anyone in accounts finds out.</p>
+        <form class="prompt js-memo" novalidate>
+          <label class="sr" for="em">email</label>
+          <input id="em" name="email" type="email" autocomplete="email" placeholder="enter your email, or your excuse to leave early…">
+          <button type="submit" data-cursor="send"><i>▤</i> + send memo</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="ft">
+    <figure class="ft-a"><div class="slot" data-img="HOME/legs.jpg" data-note="pinstripe suit, black tights, white glove, newspaper, leather bag"></div></figure>
+    <div class="ft-mid">
+      <p class="ft-claim">dressed for the meeting.<br><em>gone before it ends.</em></p>
+      <div class="ft-cols">
+        <p><b>showroom</b>47th floor, porta nuova<br>milano · by appointment</p>
+        <p><b>office hours</b>mon–fri, 10:00–17:59<br>never on fridays after lunch</p>
+        <p><b>pages</b><a href="inbox.html">collection</a><a href="memo.html">the column</a><a href="meeting.html">1:1 fitting</a><a href="hr.html">HR</a><a href="expenses.html">bag</a></p>
+      </div>
+      <p class="ft-big">OUT OF OFFICE</p>
+      <div class="ft-bot"><span>© 2026 out of office · all rights reserved, none respected</span><span class="ft-sign">ghostly.grl <i>♥</i></span><span>a concept, not a real label</span></div>
+    </div>
+    <figure class="ft-b"><div class="slot" data-img="HOME/cabinet.jpg" data-note="two girls on a filing cabinet, white studio, phone cord, pinstripe"></div></figure>
+  </footer>
+
+  <!-- ═══════════ TASKBAR (from v1) ═══════════ -->
+  <nav class="bar" aria-label="main">
+    <div class="bar-l">
+      <a href="inbox.html" class="task" data-cursor="open"><i class="t-ico t-folder"></i><span>collection</span></a>
+      <a href="memo.html" class="task" data-cursor="open"><i class="t-ico t-doc"></i><span>the column</span></a>
+    </div>
+    <button class="orb" aria-label="start" aria-expanded="false" data-cursor="start"><span class="logo-ooo"><i></i><i></i><i></i></span></button>
+    <div class="bar-r">
+      <a href="meeting.html" class="task" data-cursor="open"><i class="t-ico t-cal"></i><span>fitting</span></a>
+      <a href="hr.html" class="task" data-cursor="open"><i class="t-ico t-hr"></i><span>HR</span></a>
+      <a href="expenses.html" class="task task--bag" data-cursor="your bag"><span>bag</span><b class="bag-n">0</b></a>
+      <p class="tray"><button class="snd js-play" aria-label="music" data-cursor="music"><i class="spk"></i><i class="eq"><b></b><b></b><b></b><b></b></i></button><i class="tray-dot"></i><span class="tray-s">in a meeting</span><time class="tray-t">--:--</time></p>
+    </div>
+  </nav>
+  <div class="start" aria-hidden="true">
+    <div class="start-user"><span class="logo-ooo"><i></i><i></i><i></i></span><p>you<small>employee 0047</small></p></div>
+    <ul class="start-list">
+      <li><a href="index.html"><i>00</i>home</a></li>
+      <li><a href="inbox.html"><i>01</i>collection<small>8 new messages</small></a></li>
+      <li><a href="memo.html"><i>02</i>the column<small>the journal</small></a></li>
+      <li><a href="meeting.html"><i>03</i>1:1 fitting<small>book the showroom</small></a></li>
+      <li><a href="hr.html"><i>04</i>HR<small>about us</small></a></li>
+      <li><a href="expenses.html"><i>05</i>bag<small>your expenses</small></a></li>
+    </ul>
+    <div class="start-foot"><span>out of office · fw26</span><button class="js-off">⏻ clock out</button></div>
+  </div>
+  <div class="off" aria-hidden="true"><p>it's now safe to turn off your computer.</p><small>(click to clock back in)</small></div>
+
+  <!-- cursor: the old arrow + a tooltip -->
+  <div class="cur" aria-hidden="true"><svg class="cur-a" viewBox="0 0 24 34"><path d="M2 2 L2 27 L8.5 21 L13 31.5 L17.5 29.5 L13 19.5 L21.5 19.5 Z"/></svg><span class="cur-t"></span></div>
+  <div class="toast" role="status"><b class="toast-k">HR</b><span class="toast-t"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
+<!--
+                 /\_/\
+                ( o.o )      OUT OF OFFICE · office siren womenswear
+           .---( > ^ < )--.  47th floor, porta nuova, milano
+           |  .--------.  |  dressed for the meeting.
+           |  |  OOO   |  |  gone before it ends.
+           |  |  ____  |  |
+           |  '--------'  |  the cat sleeps on the warm monitor.
+           '---.______.---'  HR has been informed.
+              __|____|__
+
+        _                  _    _                         _
+  __ _ | |__    ___   ___ | |_ | | _   _      __ _  _ __ | |
+ / _` || '_ \  / _ \ / __|| __|| || | | |    / _` || '__|| |
+| (_| || | | || (_) |\__ \| |_ | || |_| | _ | (_| || |   | |
+ \__, ||_| |_| \___/ |___/ \__||_| \__, |(_) \__, ||_|   |_|
+ |___/                             |___/     |___/    ♥
+
+   concept, design & code · sent from the 47th floor
+-->

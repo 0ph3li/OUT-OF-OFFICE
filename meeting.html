@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  OUT OF OFFICE — meeting · the 1:1 fitting
+  v4 "2004, today"
+
+  the only meeting worth going to: one hour, one person, the
+  showroom on the 47th floor. booked like a calendar invite.
+
+  head ............. the giant 1:1, "next available" (the real
+                     first free hour), the wide photo with an
+                     outlook reminder you can snooze
+  agenda ........... the hour minute by minute; a red "now" line
+                     runs down it as you scroll
+  calendar ......... the real next five working days, 10:00–17:59;
+                     busy with pointless meetings, the free hours
+                     glow. click one and the fitting drops in
+  the invite ....... what to try on (your bag is already ticked),
+                     your name, send: the invite is accepted,
+                     add it to your calendar (.ics), or cancel it
+  conference 47B ... the showroom as a meeting room: what's in it
+  sign off ......... this meeting could not have been an email
+
+  concept, design & code by ghostly.grl ♥
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>meeting — the 1:1 fitting · OUT OF OFFICE</title>
+<meta name="description" content="book a 1:1 fitting at the out of office showroom, 47th floor, porta nuova, milano. one hour, one person, the whole collection. the only meeting worth going to.">
+<meta name="theme-color" content="#f4f1ec">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..900;1,300..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/meeting.css">
+</head>
+<body class="pv">
+
+  <!-- ═══════════ TOP ═══════════ -->
+  <header class="top">
+    <p class="top-l">1:1 fitting · conference room 47B</p>
+    <a href="index.html" class="top-logo" aria-label="out of office, home">OUT OF OFFICE</a>
+    <p class="top-r js-top-st">no meetings booked</p>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ 01 · THE HEAD ═══════════ -->
+    <section class="mt" aria-label="the 1:1 fitting">
+      <div class="mt-l">
+        <p class="mt-k">private fittings · 47th floor, porta nuova, milano</p>
+        <h1 class="mt-h" aria-label="one to one"><span class="mt-a">1</span><span class="mt-c">:</span><span class="mt-b">1</span></h1>
+        <p class="mt-s">one hour, one person, the whole collection. <em>the only meeting worth going to.</em></p>
+      </div>
+      <aside class="nx" aria-label="next available">
+        <p class="nx-k"><i class="nx-dot"></i> next available</p>
+        <p class="nx-d js-nx-d">—</p>
+        <p class="nx-t js-nx-t">—</p>
+        <dl>
+          <div><dt>where</dt><dd>conference room 47B</dd></div>
+          <div><dt>length</dt><dd>59 minutes</dd></div>
+          <div><dt>dial-in</dt><dd><em>none. come in person.</em></dd></div>
+        </dl>
+        <a href="#cal" class="gpill gpill--ink mgn nx-go" data-cursor="book it">book this slot</a>
+      </aside>
+
+      <figure class="mt-pic"><div class="slot" data-img="MEETING/head.jpg" data-note="wide, 2004: a meeting room with a long table, one woman alone at the head of it, pinstripe, kitten heels on the table, city behind the glass, flash"></div>
+        <div class="rem js-rem" role="status">
+          <div class="rem-bar"><span>1 reminder</span><button class="rem-x js-rem-x" aria-label="dismiss" data-cursor="dismiss">×</button></div>
+          <div class="rem-in">
+            <i class="rem-ic" aria-hidden="true"></i>
+            <p><b>1:1 fitting</b><span>conference room 47B · <em class="js-rem-in">in 15 minutes</em></span></p>
+          </div>
+          <div class="rem-f"><button class="js-snooze" data-cursor="snooze">snooze</button><button class="js-rem-x" data-cursor="dismiss">dismiss</button></div>
+        </div>
+        <p class="mt-glow glow" aria-hidden="true"><span>A</span><span>C</span><span>C</span><span>E</span><span>P</span><span>T</span></p>
+      </figure>
+    </section>
+
+    <!-- ═══════════ 02 · THE AGENDA ═══════════ -->
+    <section class="ag" aria-label="agenda">
+      <div class="ag-l">
+        <p class="ag-k">agenda · 59 minutes</p>
+        <h2 class="ag-h">the <em>agenda.</em></h2>
+        <p class="ag-s">no slides. no action items. one mirror.</p>
+        <figure class="ag-pic"><div class="slot" data-img="MEETING/agenda.jpg" data-note="portrait, 2004: a girl in a fitting room in a sheer shirt, the curtain half open, a phone in her hand"></div></figure>
+      </div>
+      <ol class="ag-list">
+        <li><time>00:00</time><div><h3>arrive.</h3><p>no badge, no lanyard. reception already knows your name and pretends not to.</p></div></li>
+        <li><time>00:05</time><div><h3>a drink.</h3><p>a cosmopolitan or an espresso. never both, it's a tuesday.</p></div></li>
+        <li><time>00:10</time><div><h3>try on.</h3><p>everything in your bag, plus one thing you didn't pick. it's always the skirt.</p></div></li>
+        <li><time>00:35</time><div><h3>the three-way mirror.</h3><p>take your time. this is the only part of the day that runs late on purpose.</p></div></li>
+        <li><time>00:50</time><div><h3>any other business.</h3><p>the slingbacks. there is always any other business, and it's always the slingbacks.</p></div></li>
+        <li><time>00:59</time><div><h3>leave early.</h3><p>out of the lift before the hour is up. wearing it, if you like.</p></div></li>
+        <i class="ag-now" aria-hidden="true"><b class="js-ag-now">00:00</b></i>
+      </ol>
+    </section>
+
+    <!-- ═══════════ 03 · THE CALENDAR ═══════════ -->
+    <section class="cal" id="cal" aria-label="book a fitting">
+      <div class="cal-head">
+        <p class="cal-k">calendar · conference room 47B · <span class="js-week">this week</span></p>
+        <h2 class="cal-h">pick a <em>free</em> hour.</h2>
+        <p class="cal-s">everything grey is someone else's meeting. everything pink is yours to take.</p>
+      </div>
+
+      <div class="cal-win">
+        <div class="det-bar"><span class="det-path">calendar · <b>47B</b> · work week</span><span class="det-dots"><i></i><i></i><i></i></span></div>
+        <div class="cal-tools">
+          <button class="cal-nav js-prev" aria-label="previous week" data-cursor="last week">‹</button>
+          <button class="cal-nav js-next" aria-label="next week" data-cursor="next week">›</button>
+          <p class="cal-range js-range">—</p>
+          <p class="cal-leg"><span><i class="lg lg--busy"></i>busy</span><span><i class="lg lg--free"></i>free</span><span><i class="lg lg--you"></i>your fitting</span></p>
+        </div>
+        <div class="grid" role="grid" aria-label="work week"></div>
+      </div>
+
+      <!-- the invite -->
+      <form class="inv js-inv" novalidate>
+        <div class="det-bar"><span class="det-path">new meeting request · <b class="js-inv-path">untitled</b></span><span class="det-dots"><i></i><i></i><i></i></span></div>
+        <div class="inv-in">
+          <div class="inv-row"><span>subject</span><b>1:1 fitting · out of office</b></div>
+          <div class="inv-row"><span>when</span><b class="js-inv-when">pick a free hour in the calendar</b></div>
+          <div class="inv-row"><span>where</span><b>conference room 47B · 47th floor, porta nuova, milano</b></div>
+          <label class="inv-row inv-row--in"><span>from</span><input class="js-name" name="name" autocomplete="name" placeholder="your name" maxlength="40" required></label>
+          <label class="inv-row inv-row--in"><span>email</span><input class="js-mail" name="email" type="email" autocomplete="email" placeholder="you@anywhere" maxlength="60" required></label>
+          <div class="inv-row inv-row--top"><span>try on</span><div class="chips js-chips"></div></div>
+          <p class="inv-note">your bag is already ticked. nothing is sent anywhere: this stays on your computer, like your out of office.</p>
+          <p class="inv-f"><span class="js-inv-msg">0 pieces · 59 minutes</span><button type="submit" class="gpill gpill--ink mgn" data-cursor="send">send invite</button></p>
+        </div>
+
+        <!-- accepted -->
+        <div class="acc" aria-live="polite">
+          <p class="acc-st"><i>✓</i> accepted</p>
+          <p class="acc-h">see you <em class="js-acc-when">tuesday</em>.</p>
+          <p class="acc-s js-acc-s">conference room 47B · bring nothing.</p>
+          <p class="acc-btns"><button class="gpill gpill--ink js-ics" type="button" data-cursor="download .ics">add to calendar</button><button class="gpill js-move" type="button" data-cursor="move it">propose new time</button><button class="gpill js-cancel" type="button" data-cursor="cancel">cancel meeting</button></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- ═══════════ 04 · CONFERENCE ROOM 47B ═══════════ -->
+    <section class="rm" aria-label="conference room 47B">
+      <div class="rm-head">
+        <h2 class="rm-h">conference <em>room</em> 47B</h2>
+        <p class="rm-s">the showroom, booked as a meeting room so nobody asks questions.</p>
+      </div>
+      <div class="rm-grid">
+        <figure class="rm-a"><div class="slot" data-img="MEETING/room-01.jpg" data-note="portrait, 2004: the showroom: a rail of pinstripe, a grey carpet, a city window, late afternoon"></div></figure>
+        <div class="rm-spec">
+          <p class="rm-k">room details</p>
+          <dl>
+            <div><dt>capacity</dt><dd>1 <em>(you)</em></dd></div>
+            <div><dt>mirror</dt><dd>three-way, floor to ceiling</dd></div>
+            <div><dt>projector</dt><dd>no. you are the presentation.</dd></div>
+            <div><dt>chairs</dt><dd>one, velvet, for the shoes</dd></div>
+            <div><dt>view</dt><dd>porta nuova, from the 47th floor</dd></div>
+            <div><dt>wi-fi</dt><dd>off, on purpose</dd></div>
+            <div><dt>catering</dt><dd>cosmopolitans, espresso</dd></div>
+            <div><dt>hours</dt><dd>mon–fri, 10:00–17:59</dd></div>
+          </dl>
+        </div>
+        <figure class="rm-b"><div class="slot" data-img="MEETING/room-02.jpg" data-note="square, 2004: the three-way mirror, a girl in slingbacks seen three times"></div></figure>
+        <figure class="rm-c"><div class="slot" data-img="MEETING/room-03.jpg" data-note="wide, 2004: a velvet chair, a pair of kitten heels next to it, a cosmopolitan on the floor, flash"></div></figure>
+      </div>
+    </section>
+
+    <!-- ═══════════ 05 · SIGN OFF ═══════════ -->
+    <section class="sign" aria-label="sign off">
+      <p class="sign-q">this meeting could <em>not</em> have been an email.</p>
+      <div class="sign-row">
+        <p class="sign-l">kind regards,<br><em>ghostly.grl ♥</em><br><small>sent from my pink razr</small></p>
+        <div class="sign-pills">
+          <a href="inbox.html" class="gpill gpill--ink mgn" data-cursor="open">the collection · 8 messages</a>
+          <a href="hr.html" class="gpill mgn" data-cursor="about us">who we are · HR</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="ft">
+    <figure class="ft-a"><div class="slot" data-img="HOME/legs.jpg" data-note="pinstripe suit, black tights, white glove, newspaper, leather bag"></div></figure>
+    <div class="ft-mid">
+      <p class="ft-claim">dressed for the meeting.<br><em>gone before it ends.</em></p>
+      <div class="ft-cols">
+        <p><b>showroom</b>47th floor, porta nuova<br>milano · by appointment</p>
+        <p><b>office hours</b>mon–fri, 10:00–17:59<br>never on fridays after lunch</p>
+        <p><b>pages</b><a href="inbox.html">collection</a><a href="memo.html">the column</a><a href="meeting.html">1:1 fitting</a><a href="hr.html">HR</a><a href="expenses.html">bag</a></p>
+      </div>
+      <p class="ft-big">OUT OF OFFICE</p>
+      <div class="ft-bot"><span>© 2026 out of office · all rights reserved, none respected</span><span class="ft-sign">ghostly.grl <i>♥</i></span><span>a concept, not a real label</span></div>
+    </div>
+    <figure class="ft-b"><div class="slot" data-img="HOME/cabinet.jpg" data-note="two girls on a filing cabinet, white studio, phone cord, pinstripe"></div></figure>
+  </footer>
+
+  <!-- ═══════════ TASKBAR (from v1) ═══════════ -->
+  <nav class="bar" aria-label="main">
+    <div class="bar-l">
+      <a href="inbox.html" class="task" data-cursor="open"><i class="t-ico t-folder"></i><span>collection</span></a>
+      <a href="memo.html" class="task" data-cursor="open"><i class="t-ico t-doc"></i><span>the column</span></a>
+    </div>
+    <button class="orb" aria-label="start" aria-expanded="false" data-cursor="start"><span class="logo-ooo"><i></i><i></i><i></i></span></button>
+    <div class="bar-r">
+      <a href="meeting.html" class="task" data-cursor="open"><i class="t-ico t-cal"></i><span>fitting</span></a>
+      <a href="hr.html" class="task" data-cursor="open"><i class="t-ico t-hr"></i><span>HR</span></a>
+      <a href="expenses.html" class="task task--bag" data-cursor="your bag"><span>bag</span><b class="bag-n">0</b></a>
+      <p class="tray"><button class="snd js-play" aria-label="music" data-cursor="music"><i class="spk"></i><i class="eq"><b></b><b></b><b></b><b></b></i></button><i class="tray-dot"></i><span class="tray-s">in a meeting</span><time class="tray-t">--:--</time></p>
+    </div>
+  </nav>
+  <div class="start" aria-hidden="true">
+    <div class="start-user"><span class="logo-ooo"><i></i><i></i><i></i></span><p>you<small>employee 0047</small></p></div>
+    <ul class="start-list">
+      <li><a href="index.html"><i>00</i>home</a></li>
+      <li><a href="inbox.html"><i>01</i>collection<small>8 new messages</small></a></li>
+      <li><a href="memo.html"><i>02</i>the column<small>the journal</small></a></li>
+      <li><a href="meeting.html"><i>03</i>1:1 fitting<small>book the showroom</small></a></li>
+      <li><a href="hr.html"><i>04</i>HR<small>about us</small></a></li>
+      <li><a href="expenses.html"><i>05</i>bag<small>your expenses</small></a></li>
+    </ul>
+    <div class="start-foot"><span>out of office · fw26</span><button class="js-off">⏻ clock out</button></div>
+  </div>
+  <div class="off" aria-hidden="true"><p>it's now safe to turn off your computer.</p><small>(click to clock back in)</small></div>
+
+  <!-- cursor: the old arrow + a tooltip -->
+  <div class="cur" aria-hidden="true"><svg class="cur-a" viewBox="0 0 24 34"><path d="M2 2 L2 27 L8.5 21 L13 31.5 L17.5 29.5 L13 19.5 L21.5 19.5 Z"/></svg><span class="cur-t"></span></div>
+  <div class="toast" role="status"><b class="toast-k">HR</b><span class="toast-t"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/meeting.js"></script>
+</body>
+</html>
+<!--
+                 /\_/\
+                ( o.o )      OUT OF OFFICE · office siren womenswear
+           .---( > ^ < )--.  47th floor, porta nuova, milano
+           |  .--------.  |  dressed for the meeting.
+           |  |  OOO   |  |  gone before it ends.
+           |  |  ____  |  |
+           |  '--------'  |  the cat sleeps on the warm monitor.
+           '---.______.---'  HR has been informed.
+              __|____|__
+
+        _                  _    _                         _
+  __ _ | |__    ___   ___ | |_ | | _   _      __ _  _ __ | |
+ / _` || '_ \  / _ \ / __|| __|| || | | |    / _` || '__|| |
+| (_| || | | || (_) |\__ \| |_ | || |_| | _ | (_| || |   | |
+ \__, ||_| |_| \___/ |___/ \__||_| \__, |(_) \__, ||_|   |_|
+ |___/                             |___/     |___/    ♥
+
+   concept, design & code · sent from the 47th floor
+-->

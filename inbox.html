@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  OUT OF OFFICE — inbox · the collection
+  v4 "2004, today"
+
+  the collection arrived overnight, as eight emails. every piece
+  is a message: a sender, a subject, one attachment (the piece).
+
+  head ............. mono INBOX title, the unread count, the mailbox
+                     card with your road to inbox zero
+  toolbar .......... glass pill folders + the view switch:
+                     messages / outlook
+  messages ......... one email, one screen: it arrives, the
+                     attachment downloads, the piece pops out of it
+                     and floats; reading it marks it read
+  outlook .......... the 2004 three-pane window: folders, the list
+                     (unread in bold, red flags), the reading pane
+  automatic replies  set your out of office (it really turns on:
+                     the taskbar goes "out of office")
+  sign off ......... kind regards, ghostly.grl · sent from my razr
+
+  concept, design & code by ghostly.grl ♥
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>inbox — the collection · OUT OF OFFICE</title>
+<meta name="description" content="the fall / winter 26 collection arrives as eight emails: a long chalk-stripe skirt, a sheer wrap shirt, a waistcoat with four bows, patent slingbacks, low-rise flares, thin metal glasses, a leather tote, a sleeveless turtleneck.">
+<meta name="theme-color" content="#f4f1ec">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..900;1,300..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/inbox.css">
+</head>
+<body class="pv">
+
+  <!-- ═══════════ TOP ═══════════ -->
+  <header class="top top--ink">
+    <p class="top-l">inbox · fall / winter 26</p>
+    <a href="index.html" class="top-logo" aria-label="out of office, home">OUT OF OFFICE</a>
+    <p class="top-r"><b class="js-unread-n">8</b> unread · you@outofoffice</p>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ 01 · THE HEAD (mono title + the mailbox) ═══════════ -->
+    <section class="vh" aria-label="the collection">
+      <div class="vh-l">
+        <p class="vh-k">the collection · fall / winter 26 · received overnight</p>
+        <h1 class="vh-h" aria-label="inbox"><span data-t="INBOX">INBOX</span><sup class="vh-n">(<b class="js-unread-n">8</b>)</sup></h1>
+        <p class="vh-s">the collection arrived overnight: eight new messages, one attachment each. <em>read them before the 9am.</em></p>
+      </div>
+      <aside class="report" aria-label="mailbox">
+        <p class="report-h"><i class="logo-ooo"><i></i><i></i><i></i></i> mailbox <small>you@outofoffice</small></p>
+        <dl>
+          <div><dt>folder</dt><dd>inbox · fw26</dd></div>
+          <div><dt>received</dt><dd>8 <em>(overnight)</em></dd></div>
+          <div><dt>unread</dt><dd class="js-unread-n">8</dd></div>
+          <div><dt>flagged</dt><dd>2 <em>(high priority)</em></dd></div>
+          <div><dt>replied</dt><dd class="js-rep-n">0</dd></div>
+          <div><dt>status</dt><dd><b class="report-st">in a meeting</b></dd></div>
+        </dl>
+        <div class="meter">
+          <p><span>road to inbox zero</span><b class="meter-n">0%</b></p>
+          <div class="meter-bar"><i class="meter-fill"></i></div>
+          <p class="meter-s">8 unread. the 9am can wait.</p>
+        </div>
+        <p class="report-btns"><button class="js-allread" data-cursor="all of them">mark all as read</button><button class="js-allunread" data-cursor="start over">mark all as unread</button></p>
+      </aside>
+      <figure class="vh-pic"><div class="slot" data-img="INBOX/head.jpg" data-note="wide, 2004: a girl at her desk at night, a beige CRT, pinstripe, kitten heels up on the desk, flash"></div>
+        <p class="bubble bubble--vh js-chat" data-msgs="you have 8 new messages|re: re: re: the skirt|who keeps replying-all?|read at 17:59. not answered."><span class="bt">you have 8 new messages</span></p>
+        <p class="vh-glow glow" aria-hidden="true"><span>U</span><span>N</span><span>R</span><span>E</span><span>A</span><span>D</span></p>
+      </figure>
+    </section>
+
+    <!-- ═══════════ 02 · THE TOOLBAR (folders + view) ═══════════ -->
+    <div class="tools" role="toolbar" aria-label="folders">
+      <div class="tools-f">
+        <button class="fp on" data-f="all">inbox <small>8</small></button>
+        <button class="fp" data-f="top">tops <small>3</small></button>
+        <button class="fp" data-f="bottom">bottoms <small>2</small></button>
+        <button class="fp" data-f="acc">shoes &amp; bags <small>3</small></button>
+        <button class="fp" data-f="low">under €150 <small>3</small></button>
+      </div>
+      <p class="tools-n"><b class="tools-c">8</b> messages · newest last</p>
+      <div class="tools-v" aria-label="view">
+        <span>view</span>
+        <button class="vw on" data-v="mail" data-cursor="messages"><i class="vw-i vw-i--mail"></i>messages</button>
+        <button class="vw" data-v="outlook" data-cursor="outlook"><i class="vw-i vw-i--ol"></i>outlook</button>
+      </div>
+    </div>
+
+    <!-- ═══════════ 03a · MESSAGES (one email, one screen) ═══════════ -->
+    <section class="mail" id="mail" aria-label="messages"></section>
+
+    <!-- ═══════════ 03b · OUTLOOK (three panes, 2004) ═══════════ -->
+    <section class="ol" id="outlook" aria-label="outlook" hidden>
+      <div class="ol-win">
+        <div class="det-bar"><span class="det-path">inbox — outlook · <b class="js-unread-n">8</b> unread</span><span class="det-dots"><i></i><i></i><i></i></span></div>
+        <div class="ol-tb">
+          <button class="js-reply" data-cursor="add it"><i>↩</i>reply</button>
+          <button class="js-replyall" data-cursor="don't"><i>↩↩</i>reply all</button>
+          <button class="js-fwd" data-cursor="forward"><i>→</i>forward</button>
+          <button class="js-del" data-cursor="delete"><i>✕</i>delete</button>
+          <button class="js-sync" data-cursor="sync"><i>⟳</i>send / receive</button>
+        </div>
+        <div class="ol-3">
+          <ul class="ol-f" aria-label="folders">
+            <li data-f="all" class="on"><i class="ol-fi"></i>inbox <b class="js-unread-n">8</b></li>
+            <li data-f="top"><i class="ol-fi"></i>tops</li>
+            <li data-f="bottom"><i class="ol-fi"></i>bottoms</li>
+            <li data-f="acc"><i class="ol-fi"></i>shoes &amp; bags</li>
+            <li data-f="low"><i class="ol-fi"></i>under €150</li>
+            <li class="ol-sep" data-go="expenses.html"><i class="ol-fi"></i>sent items <b class="bag-n">0</b></li>
+            <li data-go="#auto"><i class="ol-fi"></i>out of office</li>
+          </ul>
+          <ul class="ol-list" aria-label="messages"></ul>
+          <div class="ol-read" aria-live="polite"></div>
+        </div>
+        <p class="det-foot"><span class="ol-c">8 items</span><span>connected to the 47th floor</span></p>
+      </div>
+    </section>
+
+    <!-- ═══════════ 04 · AUTOMATIC REPLIES ═══════════ -->
+    <section class="auto" id="auto" aria-label="automatic replies">
+      <div class="auto-l">
+        <p class="vh-k">tools › automatic replies</p>
+        <h2 class="auto-h">set your <em>out of office.</em></h2>
+        <p class="auto-s">the whole collection was made for this one setting. write it, turn it on, leave.</p>
+        <figure class="auto-pic"><div class="slot" data-img="INBOX/reply.jpg" data-note="2004: red nails on a pink razr flip phone, a keyboard, a cosmopolitan (portrait)"></div></figure>
+      </div>
+      <form class="auto-win">
+        <div class="det-bar"><span class="det-path">automatic replies</span><span class="det-dots"><i></i><i></i><i></i></span></div>
+        <div class="auto-in">
+          <label class="auto-sw"><input type="checkbox" class="js-auto"><i></i><span>send automatic replies</span></label>
+          <div class="auto-row"><span>from</span><b class="auto-from">today, 17:59</b><span>until</span><b>never</b></div>
+          <div class="auto-row"><span>to</span><b>everyone · inside and outside the office</b></div>
+          <div class="auto-row"><span>subject</span><b>out of office: re: everything</b></div>
+          <textarea class="auto-msg" rows="6" aria-label="your automatic reply">hi ✨ i'm currently out of office *°•.
+for anything urgent, please contact someone who cares.
+i won't have access to email, the 9am or reply-all.
+back never ♡</textarea>
+          <p class="auto-foot"><span>sent from my pink razr</span><button type="submit" class="gpill gpill--ink auto-go" data-cursor="leave">turn it on</button></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- ═══════════ 05 · SIGN OFF ═══════════ -->
+    <section class="sign" aria-label="sign off">
+      <p class="sign-q">all eight messages were <em>read.</em> none of them were answered.</p>
+      <div class="sign-row">
+        <p class="sign-l">kind regards,<br><em>ghostly.grl ♥</em><br><small>sent from my pink razr</small></p>
+        <div class="sign-pills">
+          <a href="meeting.html" class="gpill gpill--ink mgn" data-cursor="book it">try them on · book a 1:1 fitting</a>
+          <a href="expenses.html" class="gpill mgn" data-cursor="your bag">file your expenses</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="ft">
+    <figure class="ft-a"><div class="slot" data-img="HOME/legs.jpg" data-note="pinstripe suit, black tights, white glove, newspaper, leather bag"></div></figure>
+    <div class="ft-mid">
+      <p class="ft-claim">dressed for the meeting.<br><em>gone before it ends.</em></p>
+      <div class="ft-cols">
+        <p><b>showroom</b>47th floor, porta nuova<br>milano · by appointment</p>
+        <p><b>office hours</b>mon–fri, 10:00–17:59<br>never on fridays after lunch</p>
+        <p><b>pages</b><a href="inbox.html">collection</a><a href="memo.html">the column</a><a href="meeting.html">1:1 fitting</a><a href="hr.html">HR</a><a href="expenses.html">bag</a></p>
+      </div>
+      <p class="ft-big">OUT OF OFFICE</p>
+      <div class="ft-bot"><span>© 2026 out of office · all rights reserved, none respected</span><span class="ft-sign">ghostly.grl <i>♥</i></span><span>a concept, not a real label</span></div>
+    </div>
+    <figure class="ft-b"><div class="slot" data-img="HOME/cabinet.jpg" data-note="two girls on a filing cabinet, white studio, phone cord, pinstripe"></div></figure>
+  </footer>
+
+  <!-- ═══════════ TASKBAR (from v1) ═══════════ -->
+  <nav class="bar" aria-label="main">
+    <div class="bar-l">
+      <a href="inbox.html" class="task" data-cursor="open"><i class="t-ico t-folder"></i><span>collection</span></a>
+      <a href="memo.html" class="task" data-cursor="open"><i class="t-ico t-doc"></i><span>the column</span></a>
+    </div>
+    <button class="orb" aria-label="start" aria-expanded="false" data-cursor="start"><span class="logo-ooo"><i></i><i></i><i></i></span></button>
+    <div class="bar-r">
+      <a href="meeting.html" class="task" data-cursor="open"><i class="t-ico t-cal"></i><span>fitting</span></a>
+      <a href="hr.html" class="task" data-cursor="open"><i class="t-ico t-hr"></i><span>HR</span></a>
+      <a href="expenses.html" class="task task--bag" data-cursor="your bag"><span>bag</span><b class="bag-n">0</b></a>
+      <p class="tray"><button class="snd js-play" aria-label="music" data-cursor="music"><i class="spk"></i><i class="eq"><b></b><b></b><b></b><b></b></i></button><i class="tray-dot"></i><span class="tray-s">in a meeting</span><time class="tray-t">--:--</time></p>
+    </div>
+  </nav>
+  <div class="start" aria-hidden="true">
+    <div class="start-user"><span class="logo-ooo"><i></i><i></i><i></i></span><p>you<small>employee 0047</small></p></div>
+    <ul class="start-list">
+      <li><a href="index.html"><i>00</i>home</a></li>
+      <li><a href="inbox.html"><i>01</i>collection<small>8 new messages</small></a></li>
+      <li><a href="memo.html"><i>02</i>the column<small>the journal</small></a></li>
+      <li><a href="meeting.html"><i>03</i>1:1 fitting<small>book the showroom</small></a></li>
+      <li><a href="hr.html"><i>04</i>HR<small>about us</small></a></li>
+      <li><a href="expenses.html"><i>05</i>bag<small>your expenses</small></a></li>
+    </ul>
+    <div class="start-foot"><span>out of office · fw26</span><button class="js-off">⏻ clock out</button></div>
+  </div>
+  <div class="off" aria-hidden="true"><p>it's now safe to turn off your computer.</p><small>(click to clock back in)</small></div>
+
+  <!-- cursor: the old arrow + a tooltip -->
+  <div class="cur" aria-hidden="true"><svg class="cur-a" viewBox="0 0 24 34"><path d="M2 2 L2 27 L8.5 21 L13 31.5 L17.5 29.5 L13 19.5 L21.5 19.5 Z"/></svg><span class="cur-t"></span></div>
+  <div class="toast" role="status"><b class="toast-k">HR</b><span class="toast-t"></span></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/inbox.js"></script>
+</body>
+</html>
+<!--
+                 /\_/\
+                ( o.o )      OUT OF OFFICE · office siren womenswear
+           .---( > ^ < )--.  47th floor, porta nuova, milano
+           |  .--------.  |  dressed for the meeting.
+           |  |  OOO   |  |  gone before it ends.
+           |  |  ____  |  |
+           |  '--------'  |  the cat sleeps on the warm monitor.
+           '---.______.---'  HR has been informed.
+              __|____|__
+
+        _                  _    _                         _
+  __ _ | |__    ___   ___ | |_ | | _   _      __ _  _ __ | |
+ / _` || '_ \  / _ \ / __|| __|| || | | |    / _` || '__|| |
+| (_| || | | || (_) |\__ \| |_ | || |_| | _ | (_| || |   | |
+ \__, ||_| |_| \___/ |___/ \__||_| \__, |(_) \__, ||_|   |_|
+ |___/                             |___/     |___/    ♥
+
+   concept, design & code · sent from the 47th floor
+-->
